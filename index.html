@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FretPath | Learn Guitar Step by Step</title>
+  <meta name="description" content="FretPath teaches absolute beginners to play acoustic guitar: posture, tuning, first chords, strumming and practice tools.">
+  <meta name="theme-color" content="#1e1b4b">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <div id="offline-banner" class="text-center small py-1">
+    <svg class="icon"><use href="icons/sprite.svg#i-offline"/></svg> You are offline. Your saved FretPath lessons still work.
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fp-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36"> <span>Fret<span class="accent">Path</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" data-page="home" href="index.html"><svg class="icon"><use href="icons/sprite.svg#i-home"/></svg> Home</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="getting-started" href="getting-started.html"><svg class="icon"><use href="icons/sprite.svg#i-gear"/></svg> Getting Started</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="tutorial" href="tutorial.html"><svg class="icon"><use href="icons/sprite.svg#i-steps"/></svg> Tutorial</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="practice" href="practice.html"><svg class="icon"><use href="icons/sprite.svg#i-practice"/></svg> Practice</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="resources" href="resources.html"><svg class="icon"><use href="icons/sprite.svg#i-tips"/></svg> Tips &amp; Resources</a></li>
+        </ul>
+        <button type="button" class="btn btn-fp btn-sm ms-lg-3 install-btn"><svg class="icon"><use href="icons/sprite.svg#i-download"/></svg> Install app</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="fp-hero py-5">
+    <div class="container py-lg-5">
+      <div class="row">
+        <div class="col-lg-7">
+          <p class="text-uppercase fw-semibold" style="color: var(--fp-amber)">Beginner acoustic guitar course</p>
+          <h1 class="display-4 mb-3">Play your first song in 30 days.</h1>
+          <p class="lead mb-4">FretPath walks you from "I've never held a guitar" to strumming real chord progressions, one small step at a time. Short lessons, interactive practice tools, and it works offline.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-fp btn-lg" href="getting-started.html">Start learning</a>
+            <button type="button" class="btn btn-outline-light btn-lg" data-narrate="#intro">
+              <svg class="icon"><use href="icons/sprite.svg#i-speaker"/></svg> <span class="narrate-text">Listen to intro</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container py-5" id="intro">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="section-title">Why learn guitar?</h2>
+          <p>The guitar is one of the most rewarding instruments to pick up. With just four chords you can play hundreds of popular songs, it is portable, and practice is a proven way to relieve stress and build focus.</p>
+          <p>Many beginners quit in the first few weeks because of sore fingers, confusing chord charts or not knowing what to practice. FretPath solves that with a clear path: learn the guitar, hold it correctly, tune it, then build chords and rhythm step by step.</p>
+        </div>
+        <div class="col-lg-6">
+          <figure class="mb-0">
+            <img src="images/posture.jpg" class="img-fluid shadow" alt="Illustration of a person sitting upright and holding an acoustic guitar correctly">
+            <figcaption class="mt-2">Good posture is the first thing you will learn.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-4">What you will learn</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 p-3">
+              <div class="feature-icon mb-3"><svg class="icon"><use href="icons/sprite.svg#i-gear"/></svg></div>
+              <h3 class="h5">Gear &amp; guitar anatomy</h3>
+              <p class="mb-0">Choose a beginner guitar, name every part, and tune to standard E A D G B E.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 p-3">
+              <div class="feature-icon mb-3"><svg class="icon"><use href="icons/sprite.svg#i-steps"/></svg></div>
+              <h3 class="h5">Your first chords</h3>
+              <p class="mb-0">Read chord diagrams and play Em, G, C and D, the four chords behind countless songs.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 p-3">
+              <div class="feature-icon mb-3"><svg class="icon"><use href="icons/sprite.svg#i-note"/></svg></div>
+              <h3 class="h5">Strumming &amp; rhythm</h3>
+              <p class="mb-0">Hold a pick, strum in time with a metronome, and learn the classic folk pattern.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100 p-3">
+              <div class="feature-icon mb-3"><svg class="icon"><use href="icons/sprite.svg#i-practice"/></svg></div>
+              <h3 class="h5">Smart practice</h3>
+              <p class="mb-0">Quizzes, flashcards, a play-along trainer and a checklist to track your progress.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <h2 class="section-title mb-4">Your learning path</h2>
+      <div class="row g-3">
+        <div class="col-md-6 col-lg-3">
+          <a href="getting-started.html" class="card h-100 p-3 text-decoration-none text-reset">
+            <span class="badge text-bg-warning mb-2 align-self-start">Step 1</span>
+            <h3 class="h6 fw-bold">Getting Started</h3>
+            <p class="small mb-0">Gear checklist, parts of the guitar diagram, and a reference tuner.</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="tutorial.html" class="card h-100 p-3 text-decoration-none text-reset">
+            <span class="badge text-bg-warning mb-2 align-self-start">Step 2</span>
+            <h3 class="h6 fw-bold">Tutorial</h3>
+            <p class="small mb-0">Seven illustrated steps plus a video lesson on your first chords.</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="practice.html" class="card h-100 p-3 text-decoration-none text-reset">
+            <span class="badge text-bg-warning mb-2 align-self-start">Step 3</span>
+            <h3 class="h6 fw-bold">Practice</h3>
+            <p class="small mb-0">Metronome, strumming trainer, chord flashcards and a quiz.</p>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <a href="resources.html" class="card h-100 p-3 text-decoration-none text-reset">
+            <span class="badge text-bg-warning mb-2 align-self-start">Step 4</span>
+            <h3 class="h6 fw-bold">Tips &amp; Resources</h3>
+            <p class="small mb-0">Common mistakes, a weekly plan, and where to keep learning.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white py-5">
+      <div class="container text-center">
+        <h2 class="section-title">Take FretPath with you</h2>
+        <p class="mx-auto" style="max-width: 640px">Install FretPath as an app on your phone or computer. It opens in its own window and all lessons, diagrams and practice tools work without an internet connection, perfect for practicing anywhere.</p>
+        <button type="button" class="btn btn-fp install-btn"><svg class="icon"><use href="icons/sprite.svg#i-download"/></svg> Install FretPath</button>
+        <p class="small text-muted mt-2 mb-0">No install button? Use your browser menu: "Install app" or "Add to Home Screen".</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2 small">
+      <span>&copy; <span data-year></span> FretPath, a beginner guitar learning app.</span>
+      <span><a href="getting-started.html">Start the course</a> · <a href="practice.html">Practice tools</a></span>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

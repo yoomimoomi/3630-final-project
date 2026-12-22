@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tips &amp; Resources | FretPath</title>
+  <meta name="description" content="Guitar practice tips, common beginner mistakes and how to fix them, a four-week plan, and resources to keep learning.">
+  <meta name="theme-color" content="#1e1b4b">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="resources">
+  <div id="offline-banner" class="text-center small py-1">
+    <svg class="icon"><use href="icons/sprite.svg#i-offline"/></svg> You are offline. Your saved FretPath lessons still work.
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fp-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36"> <span>Fret<span class="accent">Path</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" data-page="home" href="index.html"><svg class="icon"><use href="icons/sprite.svg#i-home"/></svg> Home</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="getting-started" href="getting-started.html"><svg class="icon"><use href="icons/sprite.svg#i-gear"/></svg> Getting Started</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="tutorial" href="tutorial.html"><svg class="icon"><use href="icons/sprite.svg#i-steps"/></svg> Tutorial</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="practice" href="practice.html"><svg class="icon"><use href="icons/sprite.svg#i-practice"/></svg> Practice</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="resources" href="resources.html"><svg class="icon"><use href="icons/sprite.svg#i-tips"/></svg> Tips &amp; Resources</a></li>
+        </ul>
+        <button type="button" class="btn btn-fp btn-sm ms-lg-3 install-btn"><svg class="icon"><use href="icons/sprite.svg#i-download"/></svg> Install app</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header py-5">
+    <div class="container">
+      <h1 class="fw-bold">Tips &amp; Resources</h1>
+      <p class="lead mb-3">Practice smarter, avoid the mistakes that stall most beginners, and find where to go next.</p>
+      <button type="button" class="btn btn-fp" data-narrate="#tips">
+        <svg class="icon"><use href="icons/sprite.svg#i-speaker"/></svg> <span class="narrate-text">Listen to the tips</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <section id="tips" class="mb-5">
+      <h2 class="section-title mb-3">Practice tips</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <h3 class="h5 fw-bold">Little and often</h3>
+            <p class="mb-0">Fifteen minutes every day beats two hours once a week. Short daily sessions build muscle memory and calluses without sore hands.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <h3 class="h5 fw-bold">Slow is fast</h3>
+            <p class="mb-0">Practice at a tempo where you make no mistakes. Speed comes automatically once the movement is clean.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <h3 class="h5 fw-bold">Warm up first</h3>
+            <p class="mb-0">Spend two minutes on finger stretches and single-note exercises (frets 1-2-3-4 on each string) before chords.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <h3 class="h5 fw-bold">Record yourself</h3>
+            <p class="mb-0">A quick phone recording reveals buzzing strings and uneven rhythm you don't notice while playing.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <h3 class="h5 fw-bold">Learn songs early</h3>
+            <p class="mb-0">As soon as you know two chords, find a song that uses them. Playing music you love is the best motivation.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 p-3">
+            <h3 class="h5 fw-bold">Keep it visible</h3>
+            <p class="mb-0">Leave your guitar on a stand instead of in its case. If it is in sight, you will pick it up more often.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mistakes" class="mb-5">
+      <h2 class="section-title mb-3">Common mistakes &amp; how to fix them</h2>
+      <div class="accordion" id="mistakeAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#m1" aria-expanded="true" aria-controls="m1">Strings buzz or sound muted</button>
+          </h3>
+          <div id="m1" class="accordion-collapse collapse show" data-bs-parent="#mistakeAccordion">
+            <div class="accordion-body">Press closer to the fret wire and arch your fingers so the fingertip, not the pad, touches the string. Pluck each string of the chord one at a time to find the culprit.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m2" aria-expanded="false" aria-controls="m2">Squeezing the neck too hard</button>
+          </h3>
+          <div id="m2" class="accordion-collapse collapse" data-bs-parent="#mistakeAccordion">
+            <div class="accordion-body">Tension causes fatigue and slows chord changes. Press until the note rings, then relax a little: use the least pressure that still sounds clean. Keep your thumb relaxed behind the neck.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m3" aria-expanded="false" aria-controls="m3">Stopping the strum to change chords</button>
+          </h3>
+          <div id="m3" class="accordion-collapse collapse" data-bs-parent="#mistakeAccordion">
+            <div class="accordion-body">Your strumming hand should never stop. If the next chord is not ready, strum the open strings on the last "&amp;" of the bar. Listeners notice broken rhythm far more than a missed note.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m4" aria-expanded="false" aria-controls="m4">Strumming from the shoulder</button>
+          </h3>
+          <div id="m4" class="accordion-collapse collapse" data-bs-parent="#mistakeAccordion">
+            <div class="accordion-body">Big arm movements are tiring and uneven. Let the motion come from a loose wrist with a little elbow, as if flicking water off your fingers.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m5" aria-expanded="false" aria-controls="m5">Practicing out of tune</button>
+          </h3>
+          <div id="m5" class="accordion-collapse collapse" data-bs-parent="#mistakeAccordion">
+            <div class="accordion-body">An out-of-tune guitar makes correct chords sound wrong and trains your ear badly. Tune every single time you pick the guitar up; it takes under a minute.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#m6" aria-expanded="false" aria-controls="m6">Skipping the boring basics</button>
+          </h3>
+          <div id="m6" class="accordion-collapse collapse" data-bs-parent="#mistakeAccordion">
+            <div class="accordion-body">Posture, metronome work and clean single notes feel slow, but they are what make songs easy later. Spend the first five minutes of every session on fundamentals.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plan" class="mb-5">
+      <h2 class="section-title mb-3">Your first four weeks</h2>
+      <div class="table-responsive">
+        <table class="table table-striped align-middle bg-white">
+          <thead class="table-dark">
+            <tr><th scope="col">Week</th><th scope="col">Focus</th><th scope="col">Daily practice (15–20 min)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>Setup &amp; Em</td><td>Tune, posture check, Em and G shapes, four down strums at 60 BPM.</td></tr>
+            <tr><th scope="row">2</th><td>C &amp; D</td><td>Add C and D. One-minute changes: G↔D, Em↔C. Try the eighth-note strum.</td></tr>
+            <tr><th scope="row">3</th><td>Progressions</td><td>G – D – Em – C with the strumming trainer. Raise the tempo by 5 BPM when it is clean.</td></tr>
+            <tr><th scope="row">4</th><td>First song</td><td>Folk strumming pattern; learn a full song with these four chords and record yourself.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="gallery" class="mb-5">
+      <h2 class="section-title mb-3">Illustration gallery: quick review</h2>
+      <div id="reviewCarousel" class="carousel slide carousel-dark mx-auto" style="max-width: 720px">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Posture"></button>
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1" aria-label="Fretting"></button>
+          <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2" aria-label="Pick grip"></button>
+        </div>
+        <div class="carousel-inner rounded-4 shadow">
+          <div class="carousel-item active">
+            <img src="images/posture-tutorial.jpg" class="d-block w-100" alt="Correct seated guitar posture">
+            <div class="carousel-caption bg-light bg-opacity-75 rounded-3 py-2">
+              <h3 class="h6 fw-bold mb-0">Posture: straight back, relaxed shoulders, neck angled up</h3>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/fretting.jpg" class="d-block w-100" alt="Fretting hand pressing just behind the fret">
+            <div class="carousel-caption bg-light bg-opacity-75 rounded-3 py-2">
+              <h3 class="h6 fw-bold mb-0">Fretting: arched fingertips just behind the fret</h3>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/pick.jpg" class="d-block w-100" alt="Holding a pick between thumb and index finger">
+            <div class="carousel-caption bg-light bg-opacity-75 rounded-3 py-2">
+              <h3 class="h6 fw-bold mb-0">Pick grip: thumb pad on top, only the tip showing</h3>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="links">
+      <h2 class="section-title mb-3">Keep learning</h2>
+      <p class="small text-muted">External links need an internet connection.</p>
+      <div class="list-group">
+        <a class="list-group-item list-group-item-action" href="https://www.justinguitar.com/categories/beginner-guitar-lessons-grade-1" target="_blank" rel="noopener">
+          <strong>JustinGuitar Beginner Course</strong>: free, structured video lessons for complete beginners.
+        </a>
+        <a class="list-group-item list-group-item-action" href="https://www.ultimate-guitar.com/" target="_blank" rel="noopener">
+          <strong>Ultimate Guitar</strong>: chords and tabs for almost any song.
+        </a>
+        <a class="list-group-item list-group-item-action" href="https://www.fender.com/play" target="_blank" rel="noopener">
+          <strong>Fender Play</strong>: song-based lessons for acoustic and electric guitar.
+        </a>
+        <a class="list-group-item list-group-item-action" href="https://www.musictheory.net/lessons" target="_blank" rel="noopener">
+          <strong>musictheory.net</strong>: interactive music theory lessons and ear trainers.
+        </a>
+        <a class="list-group-item list-group-item-action" href="https://www.reddit.com/r/Guitar/" target="_blank" rel="noopener">
+          <strong>r/Guitar</strong>: a large community for questions, gear advice and motivation.
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2 small">
+      <span>&copy; <span data-year></span> FretPath, a beginner guitar learning app.</span>
+      <span><a href="getting-started.html">Start the course</a> · <a href="practice.html">Practice tools</a></span>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

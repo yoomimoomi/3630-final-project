@@ -1,0 +1,233 @@
+:root {
+  --fp-indigo: #1b2632;
+  --fp-indigo-2: #2C3B4D;
+  --fp-amber: #FFB162;
+  --fp-amber-light: #FFD1A3;
+  --fp-cream: #EEE9DF;
+  --fp-ink: #1f2937;
+}
+
+body {
+  background: var(--fp-cream);
+  color: var(--fp-ink);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+.icon {
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: -0.2em;
+}
+
+/* Navigation */
+.fp-navbar {
+  background: var(--fp-indigo);
+}
+.fp-navbar .navbar-brand {
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: var(--fp-amber-light);
+}
+.fp-navbar .navbar-brand .accent {
+  color: var(--fp-amber);
+}
+.fp-navbar .nav-link {
+  color: #c7d2fe;
+}
+.fp-navbar .nav-link:hover,
+.fp-navbar .nav-link.active {
+  color: var(--fp-amber);
+}
+
+/* Hero */
+.fp-hero {
+  position: relative;
+  color: #fff;
+  background: var(--fp-indigo) url("../images/hero-image.jpg") center / cover no-repeat;
+}
+.fp-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(30, 27, 75, 0.95) 0%, rgba(30, 27, 75, 0.6) 60%, rgba(30, 27, 75, 0.2) 100%);
+}
+.fp-hero > .container {
+  position: relative;
+}
+.fp-hero h1 {
+  font-weight: 800;
+}
+.fp-hero .lead {
+  color: #e0e7ff;
+}
+
+.page-header {
+  background: linear-gradient(135deg, var(--fp-indigo), var(--fp-indigo-2));
+  color: #fff;
+}
+.page-header p {
+  color: #c7d2fe;
+}
+
+.btn-fp {
+  background: var(--fp-amber);
+  border-color: var(--fp-amber);
+  color: var(--fp-indigo);
+  font-weight: 600;
+}
+.btn-fp:hover,
+.btn-fp:focus {
+  background: #d97706;
+  border-color: #d97706;
+  color: #fff;
+}
+
+.section-title {
+  color: var(--fp-indigo);
+  font-weight: 800;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 16px rgba(30, 27, 75, 0.08);
+}
+
+.feature-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--fp-amber-light);
+  color: var(--fp-indigo);
+}
+.feature-icon .icon {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+figure img {
+  border-radius: 0.75rem;
+}
+figcaption {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Annotated guitar diagram */
+.guitar-diagram {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border-radius: 1rem;
+}
+.guitar-diagram .label {
+  cursor: pointer;
+  font: 600 15px "Segoe UI", Arial, sans-serif;
+  fill: var(--fp-indigo);
+}
+.guitar-diagram .label:hover,
+.guitar-diagram .label.active {
+  fill: #d97706;
+}
+.guitar-diagram .leader {
+  stroke: var(--fp-indigo-2);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+/* Chord diagrams */
+.chord-card svg {
+  width: 100%;
+  max-width: 170px;
+}
+.chord-card .chord-name {
+  font-weight: 800;
+  color: var(--fp-indigo);
+}
+
+/* Tutorial steps */
+.step-number {
+  flex: 0 0 auto;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--fp-amber);
+  color: var(--fp-indigo);
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Practice tools */
+.beat-dot {
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: inline-block;
+  transition: background 0.05s;
+}
+.beat-dot.on {
+  background: var(--fp-amber);
+}
+.beat-dot.on.accent {
+  background: #dc2626;
+}
+
+.strum-arrow {
+  font-size: 2rem;
+  width: 3rem;
+  text-align: center;
+  color: #9ca3af;
+  display: inline-block;
+}
+.strum-arrow.on {
+  color: var(--fp-amber);
+  transform: scale(1.25);
+}
+
+.flashcard {
+  min-height: 260px;
+}
+
+.quiz-option.correct {
+  background: #d1fae5;
+  border-color: #10b981;
+}
+.quiz-option.wrong {
+  background: #fee2e2;
+  border-color: #ef4444;
+}
+
+.video-wrapper video {
+  width: 100%;
+  border-radius: 1rem;
+  background: #111827;
+}
+
+/* Offline / install UI */
+#offline-banner {
+  display: none;
+  background: #7c2d12;
+  color: #fff;
+}
+body.is-offline #offline-banner {
+  display: block;
+}
+
+footer {
+  background: var(--fp-indigo);
+  color: #c7d2fe;
+}
+footer a {
+  color: var(--fp-amber-light);
+}
+
+@media (display-mode: standalone) {
+  .install-btn {
+    display: none !important;
+  }
+}

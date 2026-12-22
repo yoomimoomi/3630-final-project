@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice | FretPath</title>
+  <meta name="description" content="Interactive guitar practice: metronome, strumming trainer, chord flashcards, a knowledge quiz and a practice checklist.">
+  <meta name="theme-color" content="#1e1b4b">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="practice">
+  <div id="offline-banner" class="text-center small py-1">
+    <svg class="icon"><use href="icons/sprite.svg#i-offline"/></svg> You are offline. Your saved FretPath lessons still work.
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fp-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36"> <span>Fret<span class="accent">Path</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" data-page="home" href="index.html"><svg class="icon"><use href="icons/sprite.svg#i-home"/></svg> Home</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="getting-started" href="getting-started.html"><svg class="icon"><use href="icons/sprite.svg#i-gear"/></svg> Getting Started</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="tutorial" href="tutorial.html"><svg class="icon"><use href="icons/sprite.svg#i-steps"/></svg> Tutorial</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="practice" href="practice.html"><svg class="icon"><use href="icons/sprite.svg#i-practice"/></svg> Practice</a></li>
+          <li class="nav-item"><a class="nav-link" data-page="resources" href="resources.html"><svg class="icon"><use href="icons/sprite.svg#i-tips"/></svg> Tips &amp; Resources</a></li>
+        </ul>
+        <button type="button" class="btn btn-fp btn-sm ms-lg-3 install-btn"><svg class="icon"><use href="icons/sprite.svg#i-download"/></svg> Install app</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-header py-5">
+    <div class="container">
+      <h1 class="fw-bold">Practice Room</h1>
+      <p class="lead mb-3">Interactive tools to build rhythm, memorize chords and check what you have learned. Grab your guitar and turn your sound on.</p>
+      <nav aria-label="Practice tools" class="d-flex flex-wrap gap-2">
+        <a class="btn btn-sm btn-outline-light" href="#strum">Strumming trainer</a>
+        <a class="btn btn-sm btn-outline-light" href="#metronome">Metronome</a>
+        <a class="btn btn-sm btn-outline-light" href="#flashcards">Chord flashcards</a>
+        <a class="btn btn-sm btn-outline-light" href="#chord-gallery">Chord gallery</a>
+        <a class="btn btn-sm btn-outline-light" href="#quiz-section">Quiz</a>
+        <a class="btn btn-sm btn-outline-light" href="#checklist-section">Checklist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container py-5">
+
+    <section id="strum" class="mb-5">
+      <h2 class="section-title">Strumming trainer (play-along demo)</h2>
+      <p>Pick a pattern and a chord progression, then press <em>Play along</em>. The highlighted arrow shows the current strum, and the chord changes every bar. Play along on your guitar.</p>
+      <div class="card">
+        <div class="card-body">
+          <div class="row g-3 align-items-end">
+            <div class="col-md-4">
+              <label for="strum-pattern" class="form-label fw-semibold">Pattern</label>
+              <select id="strum-pattern" class="form-select">
+                <option value="basic">Beginner: 4 down strums</option>
+                <option value="eighths">Eighths: D U D U D U D U</option>
+                <option value="folk">Folk: D – D U – U D U</option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label for="strum-progression" class="form-label fw-semibold">Progression</label>
+              <select id="strum-progression" class="form-select">
+                <option value="G D Em C">G – D – Em – C (pop)</option>
+                <option value="Em C G D">Em – C – G – D</option>
+                <option value="C G Am G">C – G – Am – G</option>
+                <option value="Em G">Em – G (easiest)</option>
+                <option value="A D E A">A – D – E – A (blues/rock)</option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label for="strum-bpm" class="form-label fw-semibold">Tempo: <span id="strum-bpm-label"></span> BPM</label>
+              <input type="range" class="form-range" id="strum-bpm" min="40" max="140" value="70">
+            </div>
+          </div>
+          <div class="row g-3 align-items-center mt-2">
+            <div class="col-md-4 text-center">
+              <div class="small text-muted">Current chord</div>
+              <div id="strum-chord" class="display-5 fw-bold" style="color: var(--fp-indigo)"></div>
+              <div id="strum-diagram" class="mx-auto" style="max-width: 150px"></div>
+            </div>
+            <div class="col-md-8 text-center">
+              <div id="strum-arrows" class="mb-3"></div>
+              <button type="button" id="strum-toggle" class="btn btn-fp btn-lg">Play along</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="row g-4 mb-5">
+      <section id="metronome" class="col-lg-6">
+        <h2 class="section-title">Metronome</h2>
+        <div class="card h-100">
+          <div class="card-body text-center">
+            <p class="text-muted small">Start slow (60 BPM). Speed up by 5 BPM only when a chord change is clean three times in a row.</p>
+            <div id="metro-dots" class="d-flex justify-content-center gap-3 my-3">
+              <span class="beat-dot"></span><span class="beat-dot"></span><span class="beat-dot"></span><span class="beat-dot"></span>
+            </div>
+            <label for="metro-bpm" class="form-label fw-semibold"><span id="metro-bpm-label"></span> BPM</label>
+            <input type="range" class="form-range" id="metro-bpm" min="40" max="200" value="60">
+            <button type="button" id="metro-toggle" class="btn btn-fp mt-2">Start</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="flashcards" class="col-lg-6">
+        <h2 class="section-title">Chord flashcards</h2>
+        <div class="card h-100">
+          <div id="flashcard" class="card-body text-center flashcard d-flex flex-column justify-content-center">
+            <p class="text-muted small mb-1">Form this chord on your guitar, then reveal to check:</p>
+            <div id="flash-name" class="display-4 fw-bold" style="color: var(--fp-indigo)"></div>
+            <div id="flash-answer" class="mx-auto my-2" style="max-width: 170px" hidden></div>
+            <div class="d-flex justify-content-center gap-2 mt-2">
+              <button type="button" id="flash-reveal" class="btn btn-outline-dark">Reveal &amp; hear</button>
+              <button type="button" id="flash-next" class="btn btn-fp">Next card</button>
+            </div>
+            <p id="flash-count" class="small text-muted mt-2 mb-0"></p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="chord-gallery" class="mb-5">
+      <h2 class="section-title">Chord gallery</h2>
+      <p>Eight open chords every beginner should know. Tap <em>Hear it</em> to listen.</p>
+      <div class="row g-3">
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="Em" data-chord-tip></div></div>
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="G" data-chord-tip></div></div>
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="C" data-chord-tip></div></div>
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="D" data-chord-tip></div></div>
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="Am" data-chord-tip></div></div>
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="E" data-chord-tip></div></div>
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="A" data-chord-tip></div></div>
+        <div class="col-6 col-md-3"><div class="card p-3 h-100" data-chord="Dm" data-chord-tip></div></div>
+      </div>
+    </section>
+
+    <section id="quiz-section" class="mb-5">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="section-title mb-0">Knowledge quiz</h2>
+        <button type="button" id="quiz-reset" class="btn btn-sm btn-outline-dark">Restart quiz</button>
+      </div>
+      <div id="quiz"></div>
+      <div id="quiz-score" aria-live="polite"></div>
+    </section>
+
+    <section id="checklist-section">
+      <h2 class="section-title">Beginner milestone checklist</h2>
+      <p>Tick off each milestone as you reach it. Your progress is saved on this device.</p>
+      <div class="progress mb-3" role="progressbar" aria-label="Checklist progress" aria-valuemin="0" aria-valuemax="100" style="height: 1.5rem">
+        <div id="checklist-progress" class="progress-bar bg-warning text-dark fw-bold"></div>
+      </div>
+      <div id="checklist" class="card">
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c1"><label class="form-check-label" for="c1">I can name the parts of the guitar.</label></li>
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c2"><label class="form-check-label" for="c2">I can tune all six strings to E A D G B E.</label></li>
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c3"><label class="form-check-label" for="c3">I sit with relaxed, upright posture.</label></li>
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c4"><label class="form-check-label" for="c4">I can play Em and G with every string ringing clearly.</label></li>
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c5"><label class="form-check-label" for="c5">I can play C and D cleanly.</label></li>
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c6"><label class="form-check-label" for="c6">I can strum four steady down strums with the metronome at 60 BPM.</label></li>
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c7"><label class="form-check-label" for="c7">I can make 30 changes between G and D in one minute.</label></li>
+          <li class="list-group-item"><input class="form-check-input me-2" type="checkbox" id="c8"><label class="form-check-label" for="c8">I can play G – D – Em – C with the folk strumming pattern.</label></li>
+        </ul>
+        <div class="card-body text-end">
+          <button type="button" id="checklist-reset" class="btn btn-sm btn-outline-secondary">Reset checklist</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2 small">
+      <span>&copy; <span data-year></span> FretPath, a beginner guitar learning app.</span>
+      <span><a href="getting-started.html">Start the course</a> · <a href="practice.html">Practice tools</a></span>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="vendor/tone/Tone.js"></script>
+  <script src="js/guitar-audio.js"></script>
+  <script src="js/chords.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
